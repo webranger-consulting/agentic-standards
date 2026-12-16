@@ -39,3 +39,7 @@ These rules apply to every change made in this repository. Follow them without b
 16. **Update the shared rules when a new version is available.** If the automated check that this project uses the newest shared standards fails, run `python tools/standards.py sync`, then run the tests and confirm every test passes.
 17. **Report the update.** Commit the result with a message such as "Update shared AI rules to vX.Y.Z", and tell the user the new version and what changed in the rules. Do this on your own working branch, and let the user review it.
 18. **Do not edit the shared rules by hand.** If you think a shared rule is wrong, tell the user, so the change can be made in the shared standards repository.
+
+## Computer setup
+
+19. **Check the computer setup first.** If a file named `SETUP.md` exists in the project folder, this computer is not set up yet. Follow `SETUP.md` before any other work, and ask the user before each step in it.
