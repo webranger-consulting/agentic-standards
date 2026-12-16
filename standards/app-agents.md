@@ -33,3 +33,9 @@ These rules apply to every change made in this repository. Follow them without b
 - Commit with a clear concise message describing what the change does for the user.
 - If something is unclear, ask before building it.
 - Keep the README.md up to date. Include a high-level overview of current features, system dependencies, and environment setup.
+
+## Keeping shared rules up to date
+
+16. **Update the shared rules when a new version is available.** If the automated check that this project uses the newest shared standards fails, run `python tools/standards.py sync`, then run the tests and confirm every test passes.
+17. **Report the update.** Commit the result with a message such as "Update shared AI rules to vX.Y.Z", and tell the user the new version and what changed in the rules. Do this on your own working branch, and let the user review it.
+18. **Do not edit the shared rules by hand.** If you think a shared rule is wrong, tell the user, so the change can be made in the shared standards repository.
