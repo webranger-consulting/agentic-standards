@@ -39,3 +39,13 @@ These rules apply to every change made in this repository. Follow them without b
 16. **Update the shared rules when a new version is available.** If the automated check that this project uses the newest shared standards fails, run `python tools/standards.py sync`, then run the tests and confirm every test passes.
 17. **Report the update.** Commit the result with a message such as "Update shared AI rules to vX.Y.Z", and tell the user the new version and what changed in the rules. Do this on your own working branch, and let the user review it.
 18. **Do not edit the shared rules by hand.** If you think a shared rule is wrong, tell the user, so the change can be made in the shared standards repository.
+
+## Setting up a new computer
+
+Before any repository work, check whether this computer is set up. If every check passes, skip this section.
+
+19. **Check the GitHub CLI.** Run `gh --version`. If it is missing, ask the user, then install it with the computer's package manager (Homebrew on a Mac, winget on Windows) or from cli.github.com. On Windows, also check that Git for Windows is installed, and ask the user to install it first if not.
+20. **Check sign-in.** Run `gh auth status`. If the user is not signed in, ask them to approve the browser sign-in, then run `gh auth login -p ssh -w`. This also creates an SSH key and uploads it to GitHub. Never ask the user for a password or token in chat.
+21. **Create the repository from the template.** Ask the user for the new repository name and the template repository name. Ask them to confirm the repository should be private. Then run `gh repo create <name> --private --template <template> --clone`.
+22. **Test.** Run the tests inside the new repository and report the result to the user.
+23. **Stop on errors.** If a step fails, stop, and tell the user the exact message and what you think it means.
